@@ -1,6 +1,6 @@
 [Desktop Entry]
-Name=RustDesk
-GenericName=Remote Desktop
+Name=BSDdesk
+GenericName=BSDdesk Remote Desktop
 Comment=Remote Desktop
 Exec=rustdesk %u
 Icon=rustdesk
@@ -8,7 +8,7 @@ Terminal=false
 Type=Application
 StartupNotify=true
 Categories=Network;RemoteAccess;GTK;
-Keywords=internet;linux;dart;rust;remote-control;p2p;teamviewer;rust-lang;rdp;remote-desktop;vnc;
+Keywords=internet;linux;remote-control;remote-desktop;vnc;bsddesk;
 Actions=new-window;
 StartupWMClass=rustdesk
 
